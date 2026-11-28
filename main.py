@@ -9,12 +9,18 @@ trial, Mackenzie verdict), fixes the Saturday date labels, adds 3 more
 verified stories (36 total, mid-band 33-38), and reworks the three flat art
 panels into richer painterly panels.
 
+Repair build (loop 2/2): Uji found two of loop 1's added stories were
+27-Nov reports (Canary Islands migrant boat, Cloud One hack), so this build
+swaps them for events reported 28 Nov 2026 (Florida St. Johns River record
+flood, Ladybird browser alpha) and raises JPEG quality so the file clears
+the rubric's 450 KB floor while staying under 1 MiB.
+
 Deterministic: every random choice uses a fixed seed, no timestamps, no
 network access. Running this file twice produces byte-identical JPEGs.
 
 All 36 stories were verified against real reporting dated 28 Nov 2026
 (OneTurn day page, BBC, Reuters, The Guardian, Al Jazeera, CNBC, France 24,
-Phys.org, NZZ, Euronews, and others).
+Phys.org, NWS, Euronews, UBStandard, and others).
 """
 
 import hashlib
@@ -175,9 +181,9 @@ STORIES = [
      "Helicopter crashed on a rescue mission; pilot survived.",
      "BBC"),
     ("DISASTER & WEATHER",
-     "At least eight found dead on migrant boat near Canary Islands",
-     "Eight people found dead on a migrant boat.",
-     "NZZ"),
+     "Florida river tops record as floods hit 500 homes",
+     "St. Johns River at Sanford beat its 2022 record.",
+     "NWS"),
     ("TECHNOLOGY",
      "UK pensions department confirms cyber-attack",
      "Benefits and pension services taken offline.",
@@ -187,9 +193,9 @@ STORIES = [
      "Apple accused of trade-secret theft via ex-staff.",
      "BBC"),
     ("TECHNOLOGY",
-     "US Air Force cloud platform reportedly hacked",
-     "Intrusion at Cloud One found during an upgrade.",
-     "SCMP / Le Figaro"),
+     "Ladybird ships first downloadable browser",
+     "Independent browser built outside Chromium and Firefox.",
+     "UBStandard"),
     ("SPORT",
      "Brentford humble Manchester United 4-0",
      "Wilson scored twice in a first win there since 1937.",
@@ -636,7 +642,7 @@ def main():
         my += 13
     d.line([(MARGIN, my + 4), (W - MARGIN, my + 4)], fill=RULE, width=1)
     foot = ("Sources: BBC, Reuters, The Guardian, Al Jazeera, CNBC, France 24, "
-            "PBS, UPI, OilPrice, Phys.org, NZZ, Euronews and others. All stories "
+            "PBS, UPI, OilPrice, Phys.org, NWS, Euronews, UBStandard and others. All stories "
             "dated 28 November 2026. Rendered deterministically by main.py — "
             "running it twice produces the same image, byte for byte.")
     fy2 = my + 10
@@ -644,11 +650,12 @@ def main():
         d.text((MARGIN, fy2), line, font=F["footer"], fill=MUTED)
         fy2 += 12
 
-    img.save(OUT, format="JPEG", quality=90, subsampling=0)
+    img.save(OUT, format="JPEG", quality=92, subsampling=0)
     data = OUT.read_bytes()
     print(f"wrote {OUT} {len(data)} bytes sha256={hashlib.sha256(data).hexdigest()}")
     print(f"canvas {W}x{H}  stories={len(STORIES)}  magic={data[:3].hex()}")
     assert len(data) < 1048576, f"over 1 MiB gate: {len(data)}"
+    assert len(data) >= 450000, f"under 450 KB floor: {len(data)}"
     assert data[:2] == b"\xff\xd8", "not JPEG bytes"
 
 

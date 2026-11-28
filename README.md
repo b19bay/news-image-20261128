@@ -23,8 +23,8 @@ All verified against reporting dated 28 November 2026. Sources are named under e
 - **Economy & Markets:** AI worries ease as Wall Street rebounds; oil near $91 as Houthi attacks tighten supply; UK energy bills to rise 26% in January; Norse Atlantic files for bankruptcy as fuel costs soar; Shanghai stocks jump 3.7%.
 - **Science & Health:** WHO says measles progress has stalled; Denisovan remains found in southern China; NASA's Escapade probes photograph Earth en route to Mars; black hole jet imaged in extreme detail.
 - **Justice & Society:** tribunal rejects Argentina's bid to halt Falklands oil drilling; UN warns hunger will deepen in 16 countries; Canada's top court largely upholds Quebec's religious symbols ban; prosecutors seek 25 years for a Canadian poison seller; student-led protests turn violent in Tirana.
-- **Disaster & Weather:** El Nino rains flood cities in Peru and Ecuador; storms leave hundreds of thousands without power in the US; eight killed in a Peruvian military helicopter crash; at least eight found dead on a migrant boat near the Canary Islands.
-- **Technology:** UK pensions department confirms a cyber-attack; OpenAI countersues Apple over trade secrets; US Air Force cloud platform reportedly hacked.
+- **Disaster & Weather:** El Nino rains flood cities in Peru and Ecuador; storms leave hundreds of thousands without power in the US; eight killed in a Peruvian military helicopter crash; Florida river tops its 2022 record as floods hit 500 homes.
+- **Technology:** UK pensions department confirms a cyber-attack; OpenAI countersues Apple over trade secrets; Ladybird ships its first downloadable browser.
 - **Sport:** Brentford humble Manchester United 4-0.
 
 ---
