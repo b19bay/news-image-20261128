@@ -18,14 +18,14 @@ Running it twice produces the same image, byte for byte (fixed seed, no timestam
 
 All verified against reporting dated 28 November 2026. Sources are named under each story in the image.
 
-- **The World:** blast beside an Afghan school in Kunar kills 10 students; Russia says it downed 1,246 Ukrainian drones; US disables a ship it says tried to breach the Iran blockade; Houthis and Saudis trade attacks; Israeli strike kills two MSF guards in Gaza City; airstrike on a Myanmar wedding venue kills about 20.
-- **Politics:** Taiwan's opposition holds Taipei; Spain votes in a snap election as the right leads polls; Labor loses Victoria after 12 years; Netanyahu offers a rotating premiership to Eisenkot; EU leaders fail to agree on the 2028-2034 budget; Germany approves its largest defence spending since the Cold War; Lula picks banker Trabuco as finance minister; Estonia to close its border with Russia.
-- **Economy & Markets:** AI worries ease as Wall Street rebounds; oil near $91 as Houthi attacks tighten supply; UK energy bills to rise 26% in January; Norse Atlantic files for bankruptcy as fuel costs soar; Shanghai stocks jump 3.7%.
-- **Science & Health:** WHO says measles progress has stalled; Denisovan remains found in southern China; NASA's Escapade probes photograph Earth en route to Mars; black hole jet imaged in extreme detail.
-- **Justice & Society:** tribunal rejects Argentina's bid to halt Falklands oil drilling; UN warns hunger will deepen in 16 countries; Canada's top court largely upholds Quebec's religious symbols ban; prosecutors seek 25 years for a Canadian poison seller; student-led protests turn violent in Tirana.
-- **Disaster & Weather:** El Nino rains flood cities in Peru and Ecuador; storms leave hundreds of thousands without power in the US; eight killed in a Peruvian military helicopter crash; Florida river tops its 2022 record as floods hit 500 homes.
-- **Technology:** UK pensions department confirms a cyber-attack; OpenAI countersues Apple over trade secrets; Ladybird ships its first downloadable browser.
-- **Sport:** Brentford humble Manchester United 4-0.
+- **The World:** blast beside an Afghan school in Kunar kills 10 students; Russia says it downed 1,246 Ukrainian drones; India and Denmark adopt a five-year action plan; Houthis and Saudis trade attacks; UN envoy lands in Mexico after Costa Rica bars entry; airstrike on a Myanmar wedding venue kills about 20.
+- **Politics:** Taiwan's opposition holds Taipei; Spain votes in a snap election as the right leads polls; Labor loses Victoria after 12 years; Netanyahu offers a rotating premiership to Eisenkot; Taiwan voters back a return to nuclear power; Bahrain summons Lebanon's envoy over Beirut remarks; Seoul watches for a Kim visit to China; Russia hits Kyiv's power grid in a daylight strike.
+- **Economy & Markets:** AI worries ease as Wall Street rebounds; oil near $91 as Houthi attacks tighten supply; Amazon workers strike in 20 countries; Bitcoin slips below $60,000 as crypto slides; Shanghai stocks jump 3.7%.
+- **Science & Health:** Pakistan's PM speaks to an astronaut in orbit; Cygnus cargo ship rolls to the pad for a Sunday launch; NASA's Escapade probes photograph Earth en route to Mars; SpaceX delays a classified Space Force launch.
+- **Justice & Society:** tribunal rejects Argentina's bid to halt Falklands oil drilling; life term in the 1997 murder of activist Ghose; 1,100 migrants reach Crete and Gavdos in two days; four jailed 10 years over a decade-old shooting; student-led protests turn violent in Tirana.
+- **Disaster & Weather:** El Nino rains flood cities in Peru and Ecuador; Macy's parade marches on Saturday after a storm delay; magnitude 5.0 earthquake rattles Los Angeles; Florida river tops its 2022 record as floods hit 500 homes.
+- **Technology:** Anthropic denies Claude was trained to sabotage work.
+- **Sport:** Leeds ease past Coventry 3-0 at Elland Road; Ipswich hold Aston Villa in a 2-2 draw; Brentford humble Manchester United 4-0.
 
 ---
 
